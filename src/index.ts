@@ -87,7 +87,7 @@ async function resolveImage(
 }
 
 /**
- * Verifies that the Docker image name is resolvable, the strategy's
+ * Checks that the Docker image name resolves, the strategy's
  * required files exist, and (when enabled) performs Docker registry
  * login using configured credentials.
  * @param pluginConfig - Raw plugin configuration from semantic-release.
