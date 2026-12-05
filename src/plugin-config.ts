@@ -15,7 +15,7 @@ type NoBake = false | null | 0 | '';
 export interface OciPluginConfig extends Config {
   readonly dockerFile?: string;
   readonly dockerRegistry?: string;
-  readonly dockerImage?: string;
+  readonly dockerImage: string;
   readonly dockerProject?: string;
   readonly dockerTags?: string | string[];
   readonly dockerArgs?: Record<string, string | boolean>;
