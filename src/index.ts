@@ -96,6 +96,7 @@ async function resolveImage(
 export async function verifyConditions(
   pluginConfig: OciPluginConfig,
   context: VerifyConditionsContext,
+  retries: number,
 ): Promise<void> {
   const config = new OciConfig(pluginConfig, context.env);
   const strategy = selectStrategy(config, context);
