@@ -127,6 +127,7 @@ export async function verifyConditions(
 export async function prepare(
   pluginConfig: OciPluginConfig,
   context: PrepareContext,
+  options?: { readonly force?: boolean },
 ): Promise<void> {
   const config = new OciConfig(pluginConfig, context.env);
   const strategy = selectStrategy(config, context);
