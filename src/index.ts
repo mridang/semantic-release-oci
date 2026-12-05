@@ -249,4 +249,4 @@ export async function success(
   context.logger.log(`ok ${String(pluginConfig.dockerImage)}`);
 }
 
-export default { verifyConditions, prepare, publish } as const;
+export default { verifyConditions, publish } as const;
