@@ -17,7 +17,7 @@ export interface OciPluginConfig extends Config {
   readonly dockerRegistry?: string;
   readonly dockerImage: string;
   readonly dockerProject?: string;
-  readonly dockerTags?: string | string[];
+  readonly dockerTags?: string[];
   readonly dockerArgs?: Record<string, string | boolean>;
   readonly dockerBuildFlags?: Record<string, string | string[] | null>;
   readonly dockerPlatform?: string | string[];
