@@ -233,4 +233,16 @@ export async function publish(
   );
 }
 
+/**
+ * Reports a successful release.
+ * @param pluginConfig - Raw plugin configuration.
+ * @param context - Semantic-release context.
+ */
+export async function success(
+  pluginConfig: OciPluginConfig,
+  context: VerifyConditionsContext,
+): Promise<void> {
+  context.logger.log(`ok ${String(pluginConfig.dockerImage)}`);
+}
+
 export default { verifyConditions, prepare, publish } as const;
