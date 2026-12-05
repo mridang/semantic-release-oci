@@ -30,6 +30,7 @@ export interface OciPluginConfig extends Config {
   readonly dockerNoCache?: boolean;
   readonly dockerBuildCacheFrom?: string | string[];
   readonly dockerTimeout?: number;
+  readonly dockerLabels?: Record<string, string>;
   readonly dockerBake?:
     | {
         readonly file?: string;
