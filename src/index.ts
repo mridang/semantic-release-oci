@@ -186,7 +186,7 @@ export async function prepare(
  * @param pluginConfig - Raw plugin configuration from semantic-release.
  * @param context - Semantic-release context with env and logger.
  */
-export async function publish(
+async function publish(
   pluginConfig: OciPluginConfig,
   context: PublishContext,
 ): Promise<void> {
