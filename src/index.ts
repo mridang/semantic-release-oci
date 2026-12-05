@@ -12,6 +12,8 @@ import type {
 } from 'semantic-release';
 import type { BuildState } from './lib/types.js';
 
+export type { OciPluginConfig } from './plugin-config.js';
+
 /**
  * Builds in flight between `prepare` and `publish`. A key whose value is
  * `undefined` marks a `prepare` that started and has not produced a build.
