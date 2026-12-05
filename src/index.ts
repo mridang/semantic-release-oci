@@ -128,7 +128,7 @@ export async function verifyConditions(
  * @param context - Semantic-release context with env and logger.
  */
 export async function prepare(
-  pluginConfig: OciPluginConfig,
+  config: OciPluginConfig,
   context: PrepareContext,
   options?: { readonly force?: boolean },
 ): Promise<void> {
