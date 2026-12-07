@@ -5,7 +5,7 @@ import type { Config } from 'semantic-release';
  * Values a JavaScript config file can leave in `dockerBake` to switch Docker
  * Bake off.
  */
-type NoBake = false | null | 0 | '';
+export type NoBake = false | null | 0 | '';
 
 /**
  * Raw plugin configuration as provided by the user in their
