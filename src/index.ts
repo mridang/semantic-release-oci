@@ -135,7 +135,7 @@ export async function verifyConditions(
  * @param pluginConfig - Raw plugin configuration from semantic-release.
  * @param context - Semantic-release context with env and logger.
  */
-export async function prepare(
+export async function prepareRelease(
   pluginConfig: OciPluginConfig,
   context: PrepareContext,
 ): Promise<void> {
@@ -244,4 +244,4 @@ export async function publish(
   );
 }
 
-export default { verifyConditions, prepare, publish } as const;
+export default { verifyConditions, prepare: prepareRelease, publish } as const;
